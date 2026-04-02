@@ -1,0 +1,41 @@
+[book]
+title = "Starry-Driver-Deployment"
+authors = ["PassingThroughStarDust"]
+language = "zh-CN"
+src = "src"
+
+[output.html]
+# Set the default theme to "light" and specify "navy" as the preferred dark theme for users who prefer a dark mode.
+default-theme = "light"
+preferred-dark-theme = "navy"
+
+# Include Mermaid.js for rendering diagrams in the documentation.
+# additional-js = ["theme/mermaid.min.js", "theme/mermaid-init.js", "theme/pagetoc.js"]
+additional-js = ["theme/mermaid.min.js", "theme/mermaid-init.js", "theme/pagetoc.js"]
+
+# Include custom CSS for the page table of contents.
+additional-css = ["theme/pagetoc.css"]
+
+# Set the base URL for the documentation site, which is important for correct linking and asset loading when deployed under a subpath.
+site-url = "/notes/starry-driver-doc/"
+
+[output.html.fold]
+# Fold all sections by default, and allow users to expand them as needed.
+enable = true
+level = 0
+
+[output.html.playground]
+# Disable the Rust playground for code snippets.
+runnable = false
+
+[preprocessor]
+
+[preprocessor.mermaid]
+command = "mdbook-mermaid"
+
+# Configure the Mermaid preprocessor to enable diagram rendering in the documentation.
+# [preprocessor.mermaid]
+# command = "mdbook-mermaid"
+
+#[preprocessor.pagetoc]
+# command = "mdbook-pagetoc"
